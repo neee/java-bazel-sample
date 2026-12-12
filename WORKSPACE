@@ -20,10 +20,10 @@ go_register_toolchains(version = "1.17.1")
 
 http_archive(
     name = "bazel_gazelle",
-    sha256 = "de69a09dc70417580aabf20a28619bb3ef60d038470c7cf8442fafcf627c21cb",
+    sha256 = "2f3768d1c257ee6802680397ffadd3d84bb7f0ee3a5944b9a810181ba76e52df",
     urls = [
-        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.24.0/bazel-gazelle-v0.24.0.tar.gz",
-        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.24.0/bazel-gazelle-v0.24.0.tar.gz",
+        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
+        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
     ],
 )
 
